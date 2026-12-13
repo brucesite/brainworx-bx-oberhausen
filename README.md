@@ -123,3 +123,4 @@ It is a plugin only, so it needs a VST3, VST2, or AAX host such as a DAW to load
 Brainworx, bx_oberhausen, and Oberheim are trademarks of their respective owners. Bx Oberhausen is a Brainworx product; this page provides usage guidance for Windows users and is not an official Brainworx publication.
 
 <!-- m:56544a5827 -->
+
